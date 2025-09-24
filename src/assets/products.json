@@ -1,0 +1,427 @@
+[
+  {
+    "id": 1,
+    "title": "Lenovo Thinkpad L14",
+    "description": "Sneller, krachtiger en beter dan ooit tevoren.\nMaak kennis met de nieuwe standaard in computerinnovatie.\nUpgrade vandaag nog naar de ultieme ervaring!",
+    "image": "src/assets/images/thinkpad_l14.webp",
+    "image2": "src/assets/images/apple_macbookPro.png",
+    "image3": "src/assets/images/acer_aspire.png",
+    "price": 209.99,
+    "vatRate": 21,
+    "stock": 90,
+    "rating": 5,
+    "category": "Lenovo",
+    "specs": [
+      {
+        "text": "Bone conduction",
+        "icon": "fas fa-stream"
+      },
+      {
+        "text": "Bluetooth 5.0",
+        "icon": "fab fa-bluetooth-b"
+      },
+      {
+        "text": "Battery Life: 24h",
+        "icon": "fas fa-battery-full"
+      },
+      {
+        "text": "Active Noise Cancelling",
+        "icon": "fas fa-volume-up"
+      },
+      {
+        "text": "Compatibility: Smartphone, tablet, laptop",
+        "icon": "fas fa-mobile-alt"
+      },
+      {
+        "text": "Supported: Siri, Google Assistant",
+        "icon": "fas fa-comment-dots"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Apple MacBook Pro 2023",
+    "description": "Ervaar grenzeloze creativiteit met de krachtige MacBook Pro. Perfect voor professionele taken en multimedia-creatie.",
+    "image": "src/assets/images/apple_macbookPro.png",
+    "image2": "src/assets/images/apple_macbookPro.png",
+    "image3": "src/assets/images/acer_aspire.png",
+    "price": 1799.99,
+    "vatRate": 21,
+    "stock": 75,
+    "rating": 5,
+    "category": "Apple",
+    "specs": [
+      {
+        "text": "Bluetooth 5.0",
+        "icon": "fab fa-bluetooth-b"
+      },
+      {
+        "text": "Battery Life: 12h",
+        "icon": "fas fa-battery-full"
+      },
+      {
+        "text": "Active Noise Cancelling",
+        "icon": "fas fa-volume-up"
+      },
+      {
+        "text": "Compatibility: iPhone, iPad, Mac",
+        "icon": "fas fa-mobile-alt"
+      },
+      {
+        "text": "Supported: Siri",
+        "icon": "fas fa-comment-dots"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Acer Swift 5",
+    "description": "Lichtgewicht, krachtig en stijlvol - de Acer Swift 5 is ontworpen voor de moderne professional onderweg.",
+    "image": "src/assets/images/acer_aspire.png",
+    "image2": "src/assets/images/apple_macbookPro.png",
+    "image3": "src/assets/images/acer_aspire.png",
+    "price": 924.99,
+    "vatRate": 21,
+    "stock": 120,
+    "rating": 4,
+    "category": "Acer",
+    "specs": [
+      {
+        "text": "Bluetooth 5.0",
+        "icon": "fab fa-bluetooth-b"
+      },
+      {
+        "text": "Battery Life: 10h",
+        "icon": "fas fa-battery-full"
+      },
+      {
+        "text": "Compatibility: Smartphone, tablet, laptop",
+        "icon": "fas fa-mobile-alt"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "title": "HP Envy x360",
+    "description": "De HP Envy x360 biedt de perfecte balans tussen prestaties en veelzijdigheid voor zowel werk als entertainment.",
+    "image": "src/assets/images/hp_pavillion15.png",
+    "image2": "src/assets/images/apple_macbookPro.png",
+    "image3": "src/assets/images/acer_aspire.png",
+    "price": 1299.99,
+    "vatRate": 21,
+    "stock": 85,
+    "rating": 4,
+    "category": "HP",
+    "specs": [
+      {
+        "text": "Bluetooth 5.0",
+        "icon": "fab fa-bluetooth-b"
+      },
+      {
+        "text": "Battery Life: 8h",
+        "icon": "fas fa-battery-full"
+      },
+      {
+        "text": "Active Noise Cancelling",
+        "icon": "fas fa-volume-up"
+      },
+      {
+        "text": "Compatibility: Smartphone, tablet, laptop",
+        "icon": "fas fa-mobile-alt"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Lenovo Yoga C940",
+    "description": "Ontdek de ultieme flexibiliteit en prestaties met de Lenovo Yoga C940. Perfect voor werk, entertainment en creativiteit.",
+    "image": "src/assets/images/thinkpad_l14.webp",
+    "image2": "src/assets/images/apple_macbookPro.png",
+    "image3": "src/assets/images/acer_aspire.png",
+    "price": 1499.99,
+    "vatRate": 21,
+    "stock": 100,
+    "rating": 4,
+    "category": "Lenovo",
+    "specs": [
+      { "text": "Bluetooth 5.0", "icon": "fab fa-bluetooth-b" },
+      { "text": "Battery Life: 10h", "icon": "fas fa-battery-full" },
+      { "text": "Active Noise Cancelling", "icon": "fas fa-volume-up" },
+      { "text": "Compatibility: Smartphone, tablet, laptop", "icon": "fas fa-mobile-alt" }
+    ]
+  },
+  {
+    "id": 6,
+    "title": "Apple iPhone 15 Pro",
+    "description": "Ontdek de grenzeloze mogelijkheden van de iPhone 15 Pro. Innovatie in elke pixel, snelheid in elke aanraking.",
+    "image": "src/assets/images/apple_macbookPro.png",
+    "image2": "src/assets/images/apple_macbookPro.png",
+    "image3": "src/assets/images/acer_aspire.png",
+    "price": 1199.99,
+    "vatRate": 21,
+    "stock": 150,
+    "rating": 5,
+    "category": "Apple",
+    "specs": [
+      { "text": "Bluetooth 5.0", "icon": "fab fa-bluetooth-b" },
+      { "text": "Battery Life: 18h", "icon": "fas fa-battery-full" },
+      { "text": "Compatibility: iPhone, iPad, Mac", "icon": "fas fa-mobile-alt" },
+      { "text": "Supported: Siri", "icon": "fas fa-comment-dots" }
+    ]
+  },
+  {
+    "id": 7,
+    "title": "HP Spectre x360",
+    "description": "Ervaar ultieme veelzijdigheid en kracht met de HP Spectre x360. Transformeer naadloos tussen laptop en tablet voor elke situatie.",
+    "image": "src/assets/images/hp_pavillion15.png",
+    "image2": "src/assets/images/apple_macbookPro.png",
+    "image3": "src/assets/images/acer_aspire.png",
+    "price": 1499.99,
+    "vatRate": 21,
+    "stock": 80,
+    "rating": 2,
+    "category": "HP",
+    "specs": [
+      { "text": "Bluetooth 5.0", "icon": "fab fa-bluetooth-b" },
+      { "text": "Battery Life: 12h", "icon": "fas fa-battery-full" },
+      { "text": "Compatibility: Smartphone, tablet, laptop", "icon": "fas fa-mobile-alt" }
+    ]
+  },
+  {
+    "id": 8,
+    "title": "Lenovo Legion Y740",
+    "description": "Dompel jezelf onder in de ultieme game-ervaring met de Lenovo Legion Y740. Krachtig, responsief en klaar voor de strijd.",
+    "image": "src/assets/images/thinkpad_l14.webp",
+    "image2": "src/assets/images/apple_macbookPro.png",
+    "image3": "src/assets/images/acer_aspire.png",
+    "price": 1799.99,
+    "vatRate": 21,
+    "stock": 65,
+    "rating": 5,
+    "category": "Lenovo",
+    "specs": [
+      { "text": "Bluetooth 5.0", "icon": "fab fa-bluetooth-b" },
+      { "text": "Battery Life: 6h", "icon": "fas fa-battery-full" },
+      { "text": "Compatibility: Smartphone, tablet, laptop", "icon": "fas fa-mobile-alt" }
+    ]
+  },
+  {
+    "id": 9,
+    "title": "Apple iPad Air 2024",
+    "description": "Ervaar de perfecte balans tussen draagbaarheid en prestaties met de nieuwe iPad Air 2024. Geavanceerd, snel en veelzijdig.",
+    "image": "src/assets/images/apple_macbookPro.png",
+    "image2": "src/assets/images/apple_macbookPro.png",
+    "image3": "src/assets/images/acer_aspire.png",
+    "price": 699.99,
+    "vatRate": 21,
+    "stock": 110,
+    "rating": 1,
+    "category": "Apple",
+    "specs": [
+      { "text": "Bluetooth 5.0", "icon": "fab fa-bluetooth-b" },
+      { "text": "Battery Life: 12h", "icon": "fas fa-battery-full" },
+      { "text": "Compatibility: iPhone, iPad, Mac", "icon": "fas fa-mobile-alt" },
+      { "text": "Supported: Siri", "icon": "fas fa-comment-dots" }
+    ]
+  },
+  {
+    "id": 10,
+    "title": "Acer Predator Helios 500",
+    "description": "Betreed de arena van gaming met de Acer Predator Helios 500. Ongeëvenaarde kracht en prestaties voor de meest veeleisende gamers.",
+    "image": "src/assets/images/acer_aspire.png",
+    "image2": "src/assets/images/apple_macbookPro.png",
+    "image3": "src/assets/images/acer_aspire.png",
+    "price": 2099.99,
+    "vatRate": 21,
+    "stock": 45,
+    "rating": 5,
+    "category": "Acer",
+    "specs": [
+      { "text": "Bluetooth 5.0", "icon": "fab fa-bluetooth-b" },
+      { "text": "Battery Life: 5h", "icon": "fas fa-battery-full" },
+      { "text": "Compatibility: Smartphone, tablet, laptop", "icon": "fas fa-mobile-alt" }
+    ]
+  },
+  {
+    "id": 11,
+    "title": "HP Pavilion 15",
+    "description": "Ontdek de perfecte balans tussen prestaties en draagbaarheid met de HP Pavilion 15. Ideaal voor dagelijkse taken en entertainment.",
+    "image": "src/assets/images/hp_pavillion15.png",
+    "image2": "src/assets/images/apple_macbookPro.png",
+    "image3": "src/assets/images/acer_aspire.png",
+    "price": 799.99,
+    "vatRate": 21,
+    "stock": 90,
+    "rating": 4,
+    "category": "HP",
+    "specs": [
+      { "text": "Bluetooth 5.0", "icon": "fab fa-bluetooth-b" },
+      { "text": "Battery Life: 8h", "icon": "fas fa-battery-full" },
+      { "text": "Compatibility: Smartphone, tablet, laptop", "icon": "fas fa-mobile-alt" }
+    ]
+  },
+  {
+    "id": 12,
+    "title": "Apple Watch Series 7",
+    "description": "Ontdek de kracht van gezondheid en connectiviteit met de Apple Watch Series 7. Jouw ultieme gezondheids- en lifestylepartner.",
+    "image": "src/assets/images/apple_macbookPro.png",
+    "image2": "src/assets/images/apple_macbookPro.png",
+    "image3": "src/assets/images/acer_aspire.png",
+    "price": 399.99,
+    "vatRate": 21,
+    "stock": 120,
+    "rating": 1,
+    "category": "Apple",
+    "specs": [
+      { "text": "Bluetooth 5.0", "icon": "fab fa-bluetooth-b" },
+      { "text": "Battery Life: 18h", "icon": "fas fa-battery-full" },
+      { "text": "Compatibility: iPhone", "icon": "fas fa-mobile-alt" },
+      { "text": "Supported: Siri", "icon": "fas fa-comment-dots" }
+    ]
+  },
+  {
+    "id": 13,
+    "title": "Lenovo IdeaPad 5",
+    "description": "Ervaar veelzijdige prestaties en stijl met de Lenovo IdeaPad 5. Perfect voor werk, studie en entertainment.",
+    "image": "src/assets/images/thinkpad_l14.webp",
+    "image2": "src/assets/images/apple_macbookPro.png",
+    "image3": "src/assets/images/acer_aspire.png",
+    "price": 878.99,
+    "vatRate": 21,
+    "stock": 80,
+    "rating": 4,
+    "category": "Lenovo",
+    "specs": [
+      { "text": "Bluetooth 5.0", "icon": "fab fa-bluetooth-b" },
+      { "text": "Battery Life: 10h", "icon": "fas fa-battery-full" },
+      { "text": "Compatibility: Smartphone, tablet, laptop", "icon": "fas fa-mobile-alt" }
+    ]
+  },
+  {
+    "id": 14,
+    "title": "Acer Chromebook Spin 713",
+    "description": "Ontdek de vrijheid van flexibel werken en entertainment met de Acer Chromebook Spin 713. Snel, veilig en betrouwbaar.",
+    "image": "src/assets/images/acer_aspire.png",
+    "image2": "src/assets/images/apple_macbookPro.png",
+    "image3": "src/assets/images/acer_aspire.png",
+    "price": 599.99,
+    "vatRate": 21,
+    "stock": 100,
+    "rating": 4,
+    "category": "Acer",
+    "specs": [
+      { "text": "Bluetooth 5.0", "icon": "fab fa-bluetooth-b" },
+      { "text": "Battery Life: 12h", "icon": "fas fa-battery-full" },
+      { "text": "Compatibility: Smartphone, tablet, laptop", "icon": "fas fa-mobile-alt" }
+    ]
+  },
+  {
+    "id": 15,
+    "title": "Apple Mac Pro",
+    "description": "Ervaar een meeslepende geluidservaring met de Apple Mac Pro. Actieve ruisonderdrukking voor een helder geluid, waar je ook bent.",
+    "image": "src/assets/images/apple_macbookPro.png",
+    "image2": "src/assets/images/apple_macbookPro.png",
+    "image3": "src/assets/images/acer_aspire.png",
+    "price": 279.99,
+    "vatRate": 21,
+    "stock": 150,
+    "rating": 5,
+    "category": "Apple",
+    "specs": [
+      { "text": "Bluetooth 5.0", "icon": "fab fa-bluetooth-b" },
+      { "text": "Battery Life: 24h", "icon": "fas fa-battery-full" },
+      { "text": "Active Noise Cancelling", "icon": "fas fa-volume-up" },
+      { "text": "Compatibility: Smartphone, tablet, laptop", "icon": "fas fa-mobile-alt" },
+      { "text": "Supported: Siri, Google Assistant, Alexa", "icon": "fas fa-comment-dots" }
+    ]
+  },
+  {
+    "id": 16,
+    "title": "HP Omen 15",
+    "description": "Betreed de wereld van gaming met de HP Omen 15. Een krachtige machine die klaar is om elke uitdaging aan te gaan.",
+    "image": "src/assets/images/hp_pavillion15.png",
+    "image2": "src/assets/images/apple_macbookPro.png",
+    "image3": "src/assets/images/acer_aspire.png",
+    "price": 1799.99,
+    "vatRate": 21,
+    "stock": 70,
+    "rating": 5,
+    "category": "HP",
+    "specs": [
+      { "text": "Bluetooth 5.0", "icon": "fab fa-bluetooth-b" },
+      { "text": "Battery Life: 7h", "icon": "fas fa-battery-full" },
+      { "text": "Compatibility: Smartphone, tablet, laptop", "icon": "fas fa-mobile-alt" }
+    ]
+  },
+  {
+    "id": 17,
+    "title": "Lenovo Smart Clock Essential",
+    "description": "Maak je leven gemakkelijker met de Lenovo Smart Clock Essential. Een handige metgezel voor je dagelijkse routines en taken.",
+    "image": "src/assets/images/thinkpad_l14.webp",
+    "image2": "src/assets/images/apple_macbookPro.png",
+    "image3": "src/assets/images/acer_aspire.png",
+    "price": 102.99,
+    "vatRate": 21,
+    "stock": 200,
+    "rating": 4,
+    "category": "Lenovo",
+    "specs": [
+      { "text": "Bluetooth 5.0", "icon": "fab fa-bluetooth-b" },
+      { "text": "Compatibility: Smartphone", "icon": "fas fa-mobile-alt" },
+      { "text": "Supported: Google Assistant", "icon": "fas fa-comment-dots" }
+    ]
+  },
+  {
+    "id": 18,
+    "title": "Acer Aspire 5",
+    "description": "Verhoog je productiviteit en entertainment met de Acer Aspire 5. Een betaalbare en krachtige oplossing voor dagelijks gebruik.",
+    "image": "src/assets/images/acer_aspire.png",
+    "image2": "src/assets/images/apple_macbookPro.png",
+    "image3": "src/assets/images/acer_aspire.png",
+    "price": 699.99,
+    "vatRate": 21,
+    "stock": 85,
+    "rating": 2,
+    "category": "Acer",
+    "specs": [
+      { "text": "Bluetooth 5.0", "icon": "fab fa-bluetooth-b" },
+      { "text": "Battery Life: 8h", "icon": "fas fa-battery-full" },
+      { "text": "Compatibility: Smartphone, tablet, laptop", "icon": "fas fa-mobile-alt" }
+    ]
+  },
+  {
+    "id": 19,
+    "title": "Apple HomePod mini",
+    "description": "Vul je huis met prachtig geluid en slimme assistentie met de Apple HomePod mini. De perfecte aanvulling op je smart home setup.",
+    "image": "src/assets/images/apple_macbookPro.png",
+    "image2": "src/assets/images/apple_macbookPro.png",
+    "image3": "src/assets/images/acer_aspire.png",
+    "price": 99.99,
+    "vatRate": 21,
+    "stock": 120,
+    "rating": 3,
+    "category": "Apple",
+    "specs": [
+      { "text": "Bluetooth 5.0", "icon": "fab fa-bluetooth-b" },
+      { "text": "Compatibility: iPhone, iPad, Mac", "icon": "fas fa-mobile-alt" },
+      { "text": "Supported: Siri", "icon": "fas fa-comment-dots" }
+    ]
+  },
+  {
+    "id": 20,
+    "title": "HP DeskJet 2755",
+    "description": "Maak je leven gemakkelijker met de HP DeskJet 2755. Een betrouwbare en veelzijdige printer voor al je printbehoeften thuis of op kantoor.",
+    "image": "src/assets/images/hp_pavillion15.png",
+    "image2": "src/assets/images/apple_macbookPro.png",
+    "image3": "src/assets/images/acer_aspire.png",
+    "price": 79.99,
+    "vatRate": 21,
+    "stock": 150,
+    "rating": 4,
+    "category": "HP",
+    "specs": [
+      { "text": "Bluetooth 5.0", "icon": "fab fa-bluetooth-b" },
+      { "text": "Compatibility: Smartphone, tablet, laptop", "icon": "fas fa-mobile-alt" }
+    ]
+  }
+]
